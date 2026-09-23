@@ -59,4 +59,4 @@
 
 Создан интерактивный дашборд для мониторинга основных показателей розничных продаж.
 
-![Retail Sales Analytics Dashboard](images/image.png)
+![superstore_analytics](image/image.png)
